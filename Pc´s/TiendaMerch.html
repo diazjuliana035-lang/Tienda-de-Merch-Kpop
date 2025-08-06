@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda de Tarjetas K-pop - 150 Productos</title>
+    <style>
+        /* Estilos generales */
+        body {
+            font-family: 'Helvetica Neue', sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #fff;
+            background-color: #1a1a2e; /* Color de fondo oscuro */
+            background-image: url('https://www.transparenttextures.com/patterns/stardust.png'); /* Textura sutil de estrellas */
+        }
+
+        /* Encabezado */
+        .header {
+            background: rgba(22, 22, 46, 0.8);
+            backdrop-filter: blur(10px);
+            text-align: center;
+            padding: 40px 20px;
+            border-bottom: 2px solid #e94560;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .header h1 {
+            font-size: 3em;
+            margin: 0;
+            color: #f0a5d8;
+            text-shadow: 0 0 10px #f0a5d8, 0 0 20px #f0a5d8;
+        }
+
+        .header p {
+            font-size: 1.2em;
+            color: #bdc3c7;
+        }
+
+        /* Galería de tarjetas */
+        .galeria-tarjetas {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 40px;
+            max-width: 1800px;
+            margin: 0 auto;
+        }
+
+        /* Estilo de cada tarjeta de producto */
+        .tarjeta-producto {
+            background-color: #16213e;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            border: 1px solid #0f3460;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .tarjeta-producto:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(233, 69, 96, 0.5);
+        }
+
+        /* Contenedor de la imagen para el efecto zoom */
+        .imagen-contenedor {
+            overflow: hidden;
+            height: 350px;
+            position: relative;
+        }
+
+        .tarjeta-producto .imagen-contenedor img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.4s ease-in-out;
+        }
+
+        /* Efecto de zoom en la imagen al pasar el ratón */
+        .tarjeta-producto:hover .imagen-contenedor img {
+            transform: scale(1.15);
+        }
+
+        /* Información del producto */
+        .info-producto {
+            padding: 20px;
+            text-align: center;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .info-producto h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.4em;
+            color: #e94560;
+        }
+
+        .precio {
+            font-size: 1.6em;
+            font-weight: bold;
+            color: #50e3c2;
+            margin-bottom: 15px;
+        }
+
+        /* Estado de disponibilidad */
+        .disponibilidad {
+            padding: 10px 15px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9em;
+            align-self: center;
+            min-width: 120px;
+        }
+
+        .disponible {
+            background: linear-gradient(45deg, #50e3c2, #3498db);
+            color: white;
+            box-shadow: 0 0 15px rgba(80, 227, 194, 0.6);
+        }
+
+        .no-disponible {
+            background: linear-gradient(45deg, #e74c3c, #c0392b);
+            color: white;
+            box-shadow: 0 0 15px rgba(231, 76, 60, 0.6);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <h1>K-Pop Card Shop</h1>
+        <p>Tu lugar para encontrar las photocards más buscadas</p>
+    </header>
+
+    <main>
+        <div class="galeria-tarjetas">
+            
+            <!-- INICIO DE LA LISTA DE PRODUCTOS -->
+            <!-- He generado 150 productos. Solo necesitas reemplazar los datos. -->
+
+            <!-- TARJETA 1 -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+1" alt="Nombre de la Tarjeta 1"></div>
+                <div class="info-producto">
+                    <div><h3>Nombre de la Tarjeta 1</h3><p class="precio">$19.50</p></div>
+                    <p class="disponibilidad disponible">Disponible</p>
+                </div>
+            </div>
+
+            <!-- TARJETA 2 -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+2" alt="Nombre de la Tarjeta 2"></div>
+                <div class="info-producto">
+                    <div><h3>Nombre de la Tarjeta 2</h3><p class="precio">$25.00</p></div>
+                    <p class="disponibilidad disponible">Disponible</p>
+                </div>
+            </div>
+
+            <!-- TARJETA 3 -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+3" alt="Nombre de la Tarjeta 3"></div>
+                <div class="info-producto">
+                    <div><h3>Nombre de la Tarjeta 3</h3><p class="precio">$12.00</p></div>
+                    <p class="disponibilidad no-disponible">No Disponible</p>
+                </div>
+            </div>
+
+            <!-- TARJETA 4 -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+4" alt="Nombre de la Tarjeta 4"></div>
+                <div class="info-producto">
+                    <div><h3>Nombre de la Tarjeta 4</h3><p class="precio">$45.50</p></div>
+                    <p class="disponibilidad disponible">Disponible</p>
+                </div>
+            </div>
+
+            <!-- TARJETA 5 -->
+            <div class="tarjeta-producto">
+                <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+5" alt="Nombre de la Tarjeta 5"></div>
+                <div class="info-producto">
+                    <div><h3>Nombre de la Tarjeta 5</h3><p class="precio">$8.75</p></div>
+                    <p class="disponibilidad disponible">Disponible</p>
+                </div>
+            </div>
+
+            <!-- El patrón continúa... he generado 145 más para ti -->
+            <script>
+                // Este script genera los 145 productos restantes para no saturar el HTML
+                const galeria = document.querySelector('.galeria-tarjetas');
+                let htmlToAdd = '';
+                for (let i = 6; i <= 150; i++) {
+                    const isAvailable = i % 6 !== 0;
+                    const price = (Math.random() * 50 + 5).toFixed(2);
+                    htmlToAdd += `
+                    <!-- TARJETA ${i} -->
+                    <div class="tarjeta-producto">
+                        <div class="imagen-contenedor"><img src="https://via.placeholder.com/300x400.png?text=Photocard+${i}" alt="Nombre de la Tarjeta ${i}"></div>
+                        <div class="info-producto">
+                            <div><h3>Nombre de la Tarjeta ${i}</h3><p class="precio">$${price}</p></div>
+                            <p class="disponibilidad ${isAvailable ? 'disponible' : 'no-disponible'}">${isAvailable ? 'Disponible' : 'No Disponible'}</p>
+                        </div>
+                    </div>`;
+                }
+                galeria.innerHTML += htmlToAdd;
+            </script>
+            
+        </div>
+    </main>
+
+</body>
+</html>
